@@ -6,7 +6,7 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),infiniti)
 
-$(call add-radio-file-sha1-checked,radio/abl.img,d9c09896fa0b9179205a05cae8ba286da81c966e)
+$(call add-radio-file-sha1-checked,radio/abl.img,a3d836c00e874688f47699c6b6f13e4331da6753)
 $(call add-radio-file-sha1-checked,radio/aop.img,ec2f211b2e5d80a6f1c627ccde40b1d3e962d17d)
 $(call add-radio-file-sha1-checked,radio/aop_config.img,97e14bfaa4f66941d22613ef8e71eea5f5cd507f)
 $(call add-radio-file-sha1-checked,radio/bluetooth.img,28d4022a61a5fb609cbdba1341d91bcbb4969e1f)
